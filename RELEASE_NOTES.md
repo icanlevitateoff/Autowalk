@@ -1,3 +1,2 @@
-- Moving while a menu or inventory is open is now the `allowMovementInMenus` config option, **off by default**. Auto Walk, Auto Pick and Auto Jump pause while a menu is open and resume when you close it.
-- **Warning:** moving in menus is easily detected by server anti-cheats and can get you kicked or banned. Only enable it on servers that allow it.
-- Replaces the old `autoWalkWithGUI` option, which was on by default. It's removed from existing configs automatically, so check `allowMovementInMenus` if you relied on it.
+- Added support for Minecraft 26.4. The 26.x jar now runs on 26.1 through 26.4.
+- Built against Fabric API 0.169.4+26.4.1.

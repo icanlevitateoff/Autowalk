@@ -4,7 +4,7 @@ A simple Fabric mod for Minecraft which adds keybinds to walk, mine and jump aut
 A Fabric port of [wwrpg's AutoWalk](https://www.curseforge.com/minecraft/mc-mods/autowalk) mod (originally Forge 1.12.2).
 
 ## Supported versions
-One jar covers **Minecraft 26.1, 26.1.1, 26.1.2, 26.2 and 26.3**.
+One jar covers **Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3 and 26.4**.
 
 Requires [Fabric Loader](https://fabricmc.net/use/) and [Fabric API](https://modrinth.com/mod/fabric-api).
 

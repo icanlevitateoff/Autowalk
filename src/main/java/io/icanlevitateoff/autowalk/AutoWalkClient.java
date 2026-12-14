@@ -23,7 +23,7 @@ import java.nio.file.Path;
 import java.util.Properties;
 
 /**
- * AutoWalk - Fabric port of wwrpg's AutoWalk mod, for Minecraft 26.1 - 26.3.
+ * AutoWalk - Fabric port of wwrpg's AutoWalk mod, for Minecraft 26.1 - 26.4.
  *
  * <ul>
  *   <li>Auto Walk (R) - toggles holding forward; tapping forward cancels it</li>
@@ -162,11 +162,11 @@ public class AutoWalkClient implements ClientModInitializer {
 		}
 	}
 
-	/** Returns a handle taking a Minecraft and returning the open screen (or null), for 26.1 - 26.3. */
+	/** Returns a handle taking a Minecraft and returning the open screen (or null), for 26.1 - 26.4. */
 	private static MethodHandle findScreenGetter() {
 		MethodHandles.Lookup lookup = MethodHandles.publicLookup();
 		try {
-			// newer versions (26.3): Minecraft.gui.screen()
+			// newer versions (26.3+): Minecraft.gui.screen()
 			java.lang.reflect.Field gui = Minecraft.class.getField("gui");
 			MethodHandle getGui = lookup.unreflectGetter(gui);
 			MethodHandle screen = lookup.findVirtual(gui.getType(), "screen",
@@ -185,7 +185,7 @@ public class AutoWalkClient implements ClientModInitializer {
 		}
 	}
 
-	/** Reads InputConstants.KEY_x at runtime: GLFW codes on 26.1/26.2, SDL scancodes on 26.3+. */
+	/** Reads InputConstants.KEY_x at runtime: GLFW codes on 26.1/26.2, SDL scancodes on 26.3 and later. */
 	private static int keyCode(String name, int glfwFallback) {
 		try {
 			return InputConstants.class.getField(name).getInt(null);
